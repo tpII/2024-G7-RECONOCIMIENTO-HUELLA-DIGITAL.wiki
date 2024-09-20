@@ -1,0 +1,1 @@
+Welcome to the 2024-G7-RECONOCIMIENTO-HUELLA-DIGITAL wiki!
